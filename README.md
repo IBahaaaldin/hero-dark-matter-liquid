@@ -11,7 +11,7 @@
 
 👉 **[Launch Live Website](https://IBahaaaldin.github.io/hero-dark-matter-liquid/)**
 
-![Hero 2: Dark Matter Liquid Stream Preview](preview.png)
+![Hero 2: Dark Matter Liquid Stream Preview](https://ibahaaaldin.github.io/hero-dark-matter-liquid/preview.png)
 
 ---
 
