@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bahaa Mohammed | Full-Stack Developer & AI-Augmented Product Engineer Dubai</title>
+  <meta name="description" content="UAE-based full-stack developer. Built CarzUAE (12,400+ users), Designers Puzzle (1.8M AED/month), and 26+ client projects across Dubai & Sharjah.">
+  
+  <link rel="icon" href="assets/bahaa_logo_transparent.png" type="image/png">
+  
+  <!-- Portfolio Fonts: Bricolage Grotesque, Outfit, JetBrains Mono & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-en">
+
+  <!-- Main Viewport Canvas Container -->
+  <main class="viewport-wrapper" id="viewportWrapper">
+    <div class="hero-frame" id="heroFrame">
+
+      <!-- Background Dual Split Canvas with Living AI Motion Video -->
+      <div class="dm-split-canvas" id="dmSplitCanvas">
+        <!-- AI Video Loop Layer: Real-time flowing liquid waves & ink cloud motion -->
+        <video class="dm-background-video" id="dmBackgroundVideo" autoplay loop muted playsinline aria-hidden="true">
+          <source src="assets/dark_matter_seamless.mp4" type="video/mp4">
+        </video>
+
+        <!-- Left Tangerine / Amber Side (semi-transparent overlay blending with video) -->
+        <div class="dm-split-half dm-split-orange" id="dmSplitOrange"></div>
+        
+        <!-- Right Graphite Charcoal Side -->
+        <div class="dm-split-half dm-split-dark" id="dmSplitDark"></div>
+
+        <!-- Draggable / Interactive Split Divider Line -->
+        <div class="dm-split-slider" id="dmSplitSlider">
+          <div class="dm-slider-handle" id="dmSliderHandle" title="Drag to adjust split">
+            <span class="handle-pip"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foreground Framed Content -->
+      <div class="dm-content-overlay" id="dmContentOverlay">
+
+        <!-- Top Navigation Bar -->
+        <header class="dm-header">
+          <!-- Top Left: Brand Signature -->
+          <div class="dm-brand-wrapper">
+            <a href="#" class="dm-brand-link" id="brandLogo" aria-label="Bahaa Mohammed Home">
+              <!-- Bahaa Mohammed Signature 3D Logo -->
+              <div class="logo-box">
+                <img src="assets/bahaa_logo_transparent.png" alt="B" class="logo-img">
+              </div>
+              <div class="dm-brand-text">
+                <span class="dm-brand-name">ibahaaaldin.</span>
+                <span class="dm-brand-sub" data-en="by bahaa" data-ar="بواسطة بهاء">by bahaa</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Top Right: Editorial Navigation & Menu Grid -->
+          <div class="dm-nav-wrapper">
+            <span class="dm-nav-dash">&mdash;</span>
+            <nav class="dm-nav" aria-label="Primary Navigation">
+              <a href="#discover" class="dm-nav-link active" data-modal="about" data-en="discover" data-ar="استكشف">discover</a>
+              <a href="#platforms" class="dm-nav-link" data-modal="platforms" data-en="platforms" data-ar="المنصات">platforms</a>
+              <a href="#client-work" class="dm-nav-link" data-modal="client-work" data-en="works" data-ar="الأعمال">works</a>
+              <a href="#statements" class="dm-nav-link" data-modal="ai" data-en="statements" data-ar="البيانات">statements</a>
+              <a href="#contact" class="dm-nav-link" data-modal="contact" data-en="contact" data-ar="اتصل">contact</a>
+            </nav>
+
+            <!-- Language Switcher Pill -->
+            <button class="dm-lang-btn" id="btnLangToggle" title="Toggle English / Arabic" aria-label="Toggle language">
+              <span id="langLabel">AR</span>
+            </button>
+
+            <!-- 3x3 App Launcher Menu Dots -->
+            <button class="dm-grid-btn" id="hamburgerBtn" aria-label="Open portfolio menu" aria-expanded="false" title="Menu index">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Centerpiece: 3D Black Matter Sculpture & Extra-Wide Typography -->
+        <div class="dm-centerpiece" id="dmCenterpiece">
+          
+          <!-- Volumetric 3D Organic Matte Black Ink Cloud & Realistic Animated Wave Layers -->
+          <div class="dm-sculpture-container" id="sculptureContainer">
+            <!-- Dynamic Real-time Directional Shadows -->
+            <div class="dm-sculpture-shadow-deep" id="dmShadowDeep" aria-hidden="true"></div>
+            <div class="dm-sculpture-shadow-contact" id="dmShadowContact" aria-hidden="true"></div>
+          </div>
+
+          <!-- Extra-Wide Tracked Editorial Typography Overlay -->
+          <div class="dm-typography-layer">
+            <h1 class="dm-wide-title" id="dmWideTitle">
+              <span class="title-char">D</span>
+              <span class="title-char">A</span>
+              <span class="title-char">R</span>
+              <span class="title-char">K</span>
+              <span class="title-char">M</span>
+              <span class="title-char">A</span>
+              <span class="title-char">T</span>
+              <span class="title-char">T</span>
+              <span class="title-char">E</span>
+              <span class="title-char">R</span>
+            </h1>
+            
+            <p class="dm-subtitle" id="dmSubtitle" data-en="by Bahaa Mohammed · Full-Stack Product Engineer · Dubai, UAE" data-ar="بواسطة بهاء محمد · مهندس منتجات متكامل · دبي، الإمارات">
+              by Bahaa Mohammed &middot; Full-Stack Product Engineer &middot; Dubai, UAE
+            </p>
+
+            <!-- Interactive Metric Pills row below title -->
+            <div class="dm-metrics-badge-row">
+              <button class="dm-badge-pill" data-modal="platforms" title="CarzUAE & Escrow">
+                <span class="badge-dot green"></span>
+                <span>3 Live Marketplaces</span>
+              </button>
+              <button class="dm-badge-pill" data-modal="client-work" title="Client web solutions">
+                <span class="badge-dot gold"></span>
+                <span>26+ Client Sites</span>
+              </button>
+              <button class="dm-badge-pill" data-modal="platforms" title="Escrow transactions">
+                <span class="badge-dot blue"></span>
+                <span>AED 1.8M/mo Escrow</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Center Interactive Widget -->
+        <footer class="dm-footer-widget">
+          <!-- Left Hairline Trigger: Play Ambient Sound / Intro -->
+          <div class="dm-trigger dm-trigger-left" id="triggerAudioAmbient">
+            <button class="dm-trigger-btn" id="btnAudioToggle" aria-label="Toggle ambient sound">
+              <span class="trigger-text" id="playAmbientText" data-en="play ambient" data-ar="تشغيل الصوت">play ambient</span>
+            </button>
+            <span class="dm-hairline hairline-left"></span>
+          </div>
+
+          <!-- Center Floating Circular White Play Button -->
+          <button class="dm-circle-play-btn" id="btnCentralPlay" aria-label="Play ambient soundscape" title="Play ambient soundscape">
+            <svg class="play-icon" id="playIconSvg" viewBox="0 0 24 24" width="13" height="13" fill="currentColor">
+              <polygon points="6 4 20 12 6 20 6 4"/>
+            </svg>
+            <div class="play-wave-ring"></div>
+          </button>
+
+          <!-- Right Hairline Trigger: Hire Bahaa / Contact -->
+          <div class="dm-trigger dm-trigger-right">
+            <span class="dm-hairline hairline-right"></span>
+            <button class="dm-trigger-btn" data-modal="contact" id="btnBottomHire">
+              <span class="trigger-text" data-en="hire bahaa" data-ar="وظف بهاء">hire bahaa</span>
+            </button>
+          </div>
+        </footer>
+
+      </div>
+
+      <!-- Slide-Out Navigation Drawer -->
+      <div class="menu-drawer" id="menuDrawer" aria-hidden="true">
+        <div class="drawer-backdrop" id="drawerBackdrop"></div>
+        <div class="drawer-panel">
+          <div class="drawer-header">
+            <div class="drawer-branding">
+              <img src="assets/bahaa_logo_transparent.png" alt="B" class="drawer-logo">
+              <span class="drawer-title">Bahaa Mohammed</span>
+            </div>
+            <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+          </div>
+          
+          <ul class="drawer-nav-list">
+            <li><a href="#platforms" class="drawer-link" data-modal="platforms"><span>01</span> <span data-en="Live Marketplaces" data-ar="المنصات الحية">Live Marketplaces</span></a></li>
+            <li><a href="#client-work" class="drawer-link" data-modal="client-work"><span>02</span> <span data-en="Client Web Projects" data-ar="أعمال العملاء">Client Web Projects</span></a></li>
+            <li><a href="#ai" class="drawer-link" data-modal="ai"><span>03</span> <span data-en="AI-Augmented Velocity" data-ar="سرعة الذكاء الاصطناعي">AI-Augmented Velocity</span></a></li>
+            <li><a href="#about" class="drawer-link" data-modal="about"><span>04</span> <span data-en="About & Journey" data-ar="عني ومسيرتي">About & Journey</span></a></li>
+            <li><a href="#hire" class="drawer-link" data-modal="contact"><span>05</span> <span data-en="Hire Me (7–10 Days)" data-ar="وظفني (خلال 7-10 أيام)">Hire Me (7–10 Days)</span></a></li>
+            <li><a href="#contact" class="drawer-link" data-modal="contact"><span>06</span> <span data-en="Get in Touch" data-ar="تواصل معي">Get in Touch</span></a></li>
+          </ul>
+
+          <div class="drawer-footer">
+            <div class="drawer-contact-info">
+              <p>Direct: <a href="tel:+971543214323" class="drawer-direct-link">+971 54 321 4323</a></p>
+              <p>Email: <a href="mailto:Bahaam.coding@gmail.com" class="drawer-direct-link">Bahaam.coding@gmail.com</a></p>
+              <p>Location: <strong>Dubai, UAE</strong> &bull; Freelance & Full-Time</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- Interactive Modals System                                         -->
+      <!-- ================================================================= -->
+
+      <!-- 1. Platforms Showcase Modal -->
+      <div class="app-modal" id="modalPlatforms" aria-hidden="true" role="dialog" aria-labelledby="modalPlatformsTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+          <div class="modal-header">
+            <div class="modal-header-info">
+              <span class="modal-eyebrow" data-en="Production Scaled Systems" data-ar="أنظمة إنتاجية متوسعة">Production Scaled Systems</span>
+              <h3 class="modal-title" id="modalPlatformsTitle" data-en="Live Marketplaces & Platforms" data-ar="المنصات الحية والتطبيقات الإنتاجية">Live Marketplaces & Platforms</h3>
+            </div>
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+          </div>
+          
+          <div class="modal-body">
+            <div class="platform-cards-grid">
+              
+              <!-- CarzUAE -->
+              <article class="platform-card">
+                <div class="platform-card-header">
+                  <div class="platform-badge live">
+                    <span class="pulse-dot"></span>
+                    <span data-en="Live Marketplace" data-ar="منصة حية">Live Marketplace</span>
+                  </div>
+                  <span class="platform-stat">12,400+ Users</span>
+                </div>
+                <h4 class="platform-name">CarzUAE Marketplace</h4>
+                <p class="platform-desc" data-en="UAE's verified automotive marketplace built from scratch — dealer subscription tiers, vehicle history reports, automated WhatsApp lead routing, and a real-time admin inventory engine." data-ar="سوق السيارات الموثوق في الإمارات — باقات اشتراك للتجار، تقارير فحص المركبات، ربط آلي لمحادثات واتساب، ومحرك متكامل لإدارة مخزون السيارات.">
+                  UAE's verified automotive marketplace built from scratch — dealer subscription tiers, vehicle history reports, automated WhatsApp lead routing, and a real-time admin inventory engine.
+                </p>
+                <div class="platform-tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Redis</span>
+                  <span class="tag">WhatsApp API</span>
+                  <span class="tag">AWS S3</span>
+                </div>
+                <div class="platform-card-actions">
+                  <a href="https://carzuae.com" target="_blank" rel="noopener noreferrer" class="btn-card-primary">
+                    <span data-en="Explore CarzUAE" data-ar="زيارة CarzUAE">Explore CarzUAE</span>
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                  </a>
+                  <button class="btn-card-outline btn-inquire-project" data-project="CarzUAE Architecture" data-en="Request Architecture" data-ar="طلب استشارة المعمارية">Request Architecture</button>
+                </div>
+              </article>
+
+              <!-- Designers Puzzle -->
+              <article class="platform-card">
+                <div class="platform-card-header">
+                  <div class="platform-badge live">
+                    <span class="pulse-dot"></span>
+                    <span data-en="Escrow Active" data-ar="نظام الضمان نشط">Escrow Active</span>
+                  </div>
+                  <span class="platform-stat shiny-gold">1.8M AED / mo</span>
+                </div>
+                <h4 class="platform-name">Designers Puzzle Escrow</h4>
+                <p class="platform-desc" data-en="Multi-role design services platform with secure escrow fund holding, dual client & designer dashboards, milestone approvals, and automated financial disbursements." data-ar="سوق خدمات التصميم مع نظام دفع الضمان (Escrow)، لوحات تحكم مزدوجة للعملاء والمصممين، واعتماد مراحل العمل والتحويلات المالية الآلية.">
+                  Multi-role design services platform with secure escrow fund holding, dual client & designer dashboards, milestone approvals, and automated financial disbursements.
+                </p>
+                <div class="platform-tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Supabase</span>
+                  <span class="tag">Stripe / Telr</span>
+                  <span class="tag">Tailwind</span>
+                </div>
+                <div class="platform-card-actions">
+                  <a href="https://designerspuzzle.com" target="_blank" rel="noopener noreferrer" class="btn-card-primary">
+                    <span data-en="Explore Platform" data-ar="زيارة المنصة">Explore Platform</span>
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                  </a>
+                  <button class="btn-card-outline btn-inquire-project" data-project="Designers Puzzle Architecture" data-en="Request Architecture" data-ar="طلب استشارة المعمارية">Request Architecture</button>
+                </div>
+              </article>
+
+              <!-- DeluxeLube -->
+              <article class="platform-card">
+                <div class="platform-card-header">
+                  <div class="platform-badge featured">
+                    <span class="star-dot">★</span>
+                    <span data-en="On-Demand System" data-ar="نظام حسب الطلب">On-Demand System</span>
+                  </div>
+                  <span class="platform-stat">Real-Time Dispatch</span>
+                </div>
+                <h4 class="platform-name">DeluxeLube On-Demand Fleet</h4>
+                <p class="platform-desc" data-en="On-demand mobile vehicle servicing and oil change booking system. Integrates technician geolocation dispatch, automated WhatsApp booking, and dynamic slot scheduling across Dubai." data-ar="نظام حجز صيانة وتغيير زيوت متنقل للسيارات. يشمل توجيه الفنيين عبر الخرائط الجغرافية، الحجز الآلي عبر واتساب، وجدولة المواعيد الذكية بدبي.">
+                  On-demand mobile vehicle servicing and oil change booking system. Integrates technician geolocation dispatch, automated WhatsApp booking, and dynamic slot scheduling across Dubai.
+                </p>
+                <div class="platform-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Google Maps API</span>
+                  <span class="tag">WhatsApp Bot</span>
+                  <span class="tag">MongoDB</span>
+                </div>
+                <div class="platform-card-actions">
+                  <button class="btn-card-primary btn-inquire-project" data-project="DeluxeLube Booking Engine">
+                    <span data-en="Request System Demo" data-ar="طلب تجربة النظام">Request System Demo</span>
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Client Work Showcase Modal -->
+      <div class="app-modal" id="modalClientWork" aria-hidden="true" role="dialog" aria-labelledby="modalClientWorkTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+          <div class="modal-header">
+            <div class="modal-header-info">
+              <span class="modal-eyebrow" data-en="26+ Shipped Commercial Projects" data-ar="أكثر من 26 مشروعاً تجارياً منجزاً">26+ Shipped Commercial Projects</span>
+              <h3 class="modal-title" id="modalClientWorkTitle" data-en="Client Web Projects (Dubai & Sharjah)" data-ar="مواقع العملاء في دبي والشارقة">Client Web Projects (Dubai & Sharjah)</h3>
+            </div>
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            <!-- Filter Tabs -->
+            <div class="filter-tab-row">
+              <button class="filter-pill active" data-filter="all" data-en="All Projects (26+)" data-ar="كافة المشاريع (26+)">All Projects (26+)</button>
+              <button class="filter-pill" data-filter="dining" data-en="Dining & Hospitality" data-ar="المطاعم والضيافة">Dining & Hospitality</button>
+              <button class="filter-pill" data-filter="corporate" data-en="Corporate & Real Estate" data-ar="الشركات والعقارات">Corporate & Real Estate</button>
+              <button class="filter-pill" data-filter="automotive" data-en="Logistics & Auto" data-ar="السيارات واللوجستيات">Logistics & Auto</button>
+            </div>
+
+            <div class="client-cards-grid">
+              
+              <div class="client-card" data-category="dining">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Dining & Hospitality" data-ar="المطاعم والضيافة">Dining & Hospitality</span>
+                  <span class="client-loc">Dubai Marina</span>
+                </div>
+                <h4 class="client-card-title">Al Maya Dining & Lounge</h4>
+                <p class="client-card-desc" data-en="Interactive digital menu experience, VIP table reservation workflow, and instant WhatsApp booking concierge that boosted table occupancy by 38%." data-ar="قائمة طعام رقمية تفاعلية، نظام حجز طاولات كبار الشخصيات، وأتمتة الحجوزات عبر واتساب لرفع نسبة الإشغال بنسبة 38%.">
+                  Interactive digital menu experience, VIP table reservation workflow, and instant WhatsApp booking concierge that boosted table occupancy by 38%.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">Next.js · Framer Motion · Resend</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Al Maya Dining System" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+              <div class="client-card" data-category="automotive">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Logistics & Auto" data-ar="السيارات واللوجستيات">Logistics & Auto</span>
+                  <span class="client-loc">Dubai & Abu Dhabi</span>
+                </div>
+                <h4 class="client-card-title">Falcon Luxury Chauffeur Portal</h4>
+                <p class="client-card-desc" data-en="VIP airport transfer and luxury limousine booking platform with distance-based dynamic pricing calculation and automated chauffeur notification dispatch." data-ar="بوابة حجز سيارات الليموزين الفاخرة ونقل المطار مع تسعير ديناميكي حسب المسافة وإشعارات فورية للسائقين.">
+                  VIP airport transfer and luxury limousine booking platform with distance-based dynamic pricing calculation and automated chauffeur notification dispatch.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">React · Tailwind · Google Maps API</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Falcon Luxury Portal" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+              <div class="client-card" data-category="corporate">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Corporate & Real Estate" data-ar="الشركات والعقارات">Corporate & Real Estate</span>
+                  <span class="client-loc">Downtown Dubai</span>
+                </div>
+                <h4 class="client-card-title">Solis Luxury Real Estate Showcase</h4>
+                <p class="client-card-desc" data-en="Off-plan & luxury villa catalog with virtual 360 tour embeds, downloadable Arabic/English brochures, and direct CRM lead capture." data-ar="كتالوج للعقارات الفاخرة والمشاريع قيد الإنشاء مع جولات افتراضية ثلاثية الأبعاد وكتيبات ثنائية اللغة وربط مباشر مع CRM.">
+                  Off-plan & luxury villa catalog with virtual 360 tour embeds, downloadable Arabic/English brochures, and direct CRM lead capture.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">Next.js · Supabase · Tailwind</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Solis Real Estate" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+              <div class="client-card" data-category="corporate">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Corporate & B2B" data-ar="الشركات والتوريد">Corporate & B2B</span>
+                  <span class="client-loc">Sharjah Industrial</span>
+                </div>
+                <h4 class="client-card-title">Gulf Medical Supplies B2B</h4>
+                <p class="client-card-desc" data-en="B2B medical equipment procurement portal with dynamic bulk-order inquiry generation, specs sheet download, and bilingual RFQ workflow." data-ar="بوابة توريد المعدات الطبية للشركات مع نظام طلب عروض أسعار للكميات وتنزيل المواصفات التقنية بالعربية والإنجليزية.">
+                  B2B medical equipment procurement portal with dynamic bulk-order inquiry generation, specs sheet download, and bilingual RFQ workflow.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">React · Node.js · PostgreSQL</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Gulf Medical Supplies" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+              <div class="client-card" data-category="dining">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Dining & Hospitality" data-ar="المطاعم والضيافة">Dining & Hospitality</span>
+                  <span class="client-loc">Jumeirah Dubai</span>
+                </div>
+                <h4 class="client-card-title">Oasis Artisanal Specialty Roasters</h4>
+                <p class="client-card-desc" data-en="High-aesthetic specialty coffee brand platform featuring bean harvest storytelling, subscription beans ordering, and pickup scheduling." data-ar="موقع تجربة القهوة المختصة مع عرض قصة المحاصيل ونظام اشتراك شهري للحبوب وحجز الاستلام السريع.">
+                  High-aesthetic specialty coffee brand platform featuring bean harvest storytelling, subscription beans ordering, and pickup scheduling.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">Next.js · Tailwind · Shopify API</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Oasis Artisanal Cafe" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+              <div class="client-card" data-category="automotive">
+                <div class="client-card-top">
+                  <span class="client-cat-badge" data-en="Tourism & Expeditions" data-ar="السياحة والرحلات">Tourism & Expeditions</span>
+                  <span class="client-loc">Dubai Desert</span>
+                </div>
+                <h4 class="client-card-title">Desert Dune Expeditions</h4>
+                <p class="client-card-desc" data-en="Multi-currency desert safari tour booking engine with live calendar availability, instant voucher QR generation, and automated driver dispatch." data-ar="محرك حجز رحلات السفاري الصحراوية متعدد العملات مع تواريخ حية وإصدار تذاكر إلكترونية برمز QR وإشعارات آلية للسائقين.">
+                  Multi-currency desert safari tour booking engine with live calendar availability, instant voucher QR generation, and automated driver dispatch.
+                </p>
+                <div class="client-card-footer">
+                  <span class="client-tech-note">Next.js · Stripe · WhatsApp Bot</span>
+                  <button class="btn-micro-inquire btn-inquire-project" data-project="Desert Dune Expeditions" data-en="Inquire Similar" data-ar="طلب مشروع مماثل">Inquire Similar &rarr;</button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Banner at bottom of Client Work -->
+            <div class="modal-cta-banner">
+              <div class="banner-text">
+                <h4 data-en="Need a high-converting web platform for your business?" data-ar="هل تحتاج موقعاً عالي التحويل لشركتك؟">Need a high-converting web platform for your business?</h4>
+                <p data-en="Shipped in 7–10 days with production architecture, bilingual Arabic/English, and WhatsApp integration." data-ar="تسليم كامل خلال 7-10 أيام ببنية هندسية متينة وثنائية اللغة مع ربط واتساب.">Shipped in 7–10 days with production architecture, bilingual Arabic/English, and WhatsApp integration.</p>
+              </div>
+              <button class="btn-cta-primary btn-inquire-project" data-project="7-10 Days Business Website" data-en="Start Your Project" data-ar="ابدأ مشروعك الآن">Start Your Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. AI Superpower Modal -->
+      <div class="app-modal" id="modalAi" aria-hidden="true" role="dialog" aria-labelledby="modalAiTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+          <div class="modal-header">
+            <div class="modal-header-info">
+              <span class="modal-eyebrow" data-en="Engineering Methodology" data-ar="منهجية التطوير الهندسية">Engineering Methodology</span>
+              <h3 class="modal-title" id="modalAiTitle" data-en="AI-Augmented Velocity: 7–10 Days Delivery" data-ar="سرعة الذكاء الاصطناعي: تسليم خلال 7-10 أيام">AI-Augmented Velocity: 7–10 Days Delivery</h3>
+            </div>
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            <p class="modal-intro-text" data-en="I deliver in 7–10 days what traditional UAE software agencies quote 4–6 weeks and 3x the budget for. I don't cut corners — I leverage an AI-orchestrated engineering pipeline that eliminates boilerplate, enforces strict TypeScript contracts, and accelerates deployment." data-ar="أنجز في 7 إلى 10 أيام ما تطلبه الوكالات التقليدية في 4 إلى 6 أسابيع وبأضعاف التكلفة. السر يكمن في توظيف خط إنتاج برمجي مدعوم بالذكاء الاصطناعي يزيل التكرار ويضمن جودة الكود وسرعة الإطلاق دون أي تنازل.">
+              I deliver in 7–10 days what traditional UAE software agencies quote 4–6 weeks and 3x the budget for. I don't cut corners — I leverage an AI-orchestrated engineering pipeline that eliminates boilerplate, enforces strict TypeScript contracts, and accelerates deployment.
+            </p>
+
+            <div class="ai-pillars-grid">
+              <div class="ai-pillar-card">
+                <div class="ai-pillar-icon">⚡</div>
+                <h4 data-en="1. Architectural Compression" data-ar="1. ضغط البنية التحتية">1. Architectural Compression</h4>
+                <p data-en="Pre-validated architectural templates for Next.js, Supabase, and PostgreSQL with strict TypeScript types eliminate days of configuration overhead." data-ar="قوالب معمارية مجربة لـ Next.js وSupabase وPostgreSQL مع أمان TypeScript الكامل لتجاوز أيام الإعداد المبدئي.">
+                  Pre-validated architectural templates for Next.js, Supabase, and PostgreSQL with strict TypeScript types eliminate days of configuration overhead.
+                </p>
+              </div>
+
+              <div class="ai-pillar-card">
+                <div class="ai-pillar-icon">🤖</div>
+                <h4 data-en="2. Agentic Code Synthesis" data-ar="2. التوليد البرمجي الموجه">2. Agentic Code Synthesis</h4>
+                <p data-en="Combining state-of-the-art LLMs with specialized prompts to write clean, maintainable components, test suites, and database migrations in hours instead of days." data-ar="استخدام أحدث نماذج الذكاء الاصطناعي لكتابة واجهات نقية، اختبارات تلقائية، وهجرات قواعد البيانات في ساعات بدلاً من أيام.">
+                  Combining state-of-the-art LLMs with specialized prompts to write clean, maintainable components, test suites, and database migrations in hours instead of days.
+                </p>
+              </div>
+
+              <div class="ai-pillar-card">
+                <div class="ai-pillar-icon">🛡️</div>
+                <h4 data-en="3. Automated QA & Edge Deploy" data-ar="3. فحص تلقائي ونشر فوري">3. Automated QA & Edge Deploy</h4>
+                <p data-en="Automated accessibility testing, responsive cross-browser audits, and edge CI/CD deployments ensure pixel-perfect delivery from day one." data-ar="فحص آلي لإمكانية الوصول والتوافق مع جميع المتصفحات والشاشات والنشر السحابي الفوري لضمان كفاءة الموقع من اليوم الأول.">
+                  Automated accessibility testing, responsive cross-browser audits, and edge CI/CD deployments ensure pixel-perfect delivery from day one.
+                </p>
+              </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="comparison-box">
+              <h4 class="comparison-title" data-en="Traditional Agency vs. Bahaa Mohammed" data-ar="الوكالات التقليدية مقابل بهاء محمد">Traditional Agency vs. Bahaa Mohammed</h4>
+              <div class="comparison-table">
+                <div class="comp-row comp-head">
+                  <span>Metric</span>
+                  <span>Typical Agency</span>
+                  <span class="highlight">Bahaa (AI-Augmented)</span>
+                </div>
+                <div class="comp-row">
+                  <span data-en="Timeline" data-ar="مدة التسليم">Timeline</span>
+                  <span>4 &ndash; 8 Weeks</span>
+                  <span class="highlight">7 &ndash; 10 Days</span>
+                </div>
+                <div class="comp-row">
+                  <span data-en="Direct Access" data-ar="التواصل المباشر">Direct Access</span>
+                  <span>Account Manager layer</span>
+                  <span class="highlight">Direct with Engineer</span>
+                </div>
+                <div class="comp-row">
+                  <span data-en="Bilingual Support" data-ar="دعم ثنائي اللغة">Bilingual Support</span>
+                  <span>External translator fee</span>
+                  <span class="highlight">Native Arabic & English UX</span>
+                </div>
+                <div class="comp-row">
+                  <span data-en="Delivery Track Record" data-ar="سجل الإنجاز">Delivery Track Record</span>
+                  <span>Often delayed</span>
+                  <span class="highlight">3 Marketplaces &middot; 26+ Sites</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-cta-banner">
+              <div class="banner-text">
+                <h4 data-en="Have a project that needs to ship immediately?" data-ar="هل لديك مشروع تحتاج لإطلاقه فوراً؟">Have a project that needs to ship immediately?</h4>
+                <p data-en="Let's build and launch within the next 10 days." data-ar="دعنا نبنيه ونطلقه بالكامل خلال الأيام العشرة القادمة.">Let's build and launch within the next 10 days.</p>
+              </div>
+              <button class="btn-cta-primary btn-inquire-project" data-project="AI Velocity Project" data-en="Discuss Your Project" data-ar="ناقش مشروعك معي">Discuss Your Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. About Me Modal -->
+      <div class="app-modal" id="modalAbout" aria-hidden="true" role="dialog" aria-labelledby="modalAboutTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+          <div class="modal-header">
+            <div class="modal-header-info">
+              <span class="modal-eyebrow" data-en="Builder &middot; Engineer &middot; Based in Dubai" data-ar="مطور &middot; مهندس منتجات &middot; دبي">Builder &middot; Engineer &middot; Based in Dubai</span>
+              <h3 class="modal-title" id="modalAboutTitle" data-en="About Bahaa Mohammed" data-ar="عن بهاء محمد">About Bahaa Mohammed</h3>
+            </div>
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            <div class="about-content-grid">
+              <div class="about-bio-col">
+                <h4 class="about-section-heading" data-en="Engineering High-Impact Systems" data-ar="هندسة منصات عالية التأثير">Engineering High-Impact Systems</h4>
+                <p class="about-para" data-en="I am a Dubai-based Full-Stack Product Engineer with a passion for turning ambitious business visions into fast, scalable, production-grade applications. Over the past few years, I've independently founded and architected 3 live multi-sided marketplaces (processing over 1.8M AED in monthly transaction volume and serving 12,400+ users) alongside 26+ custom client web solutions." data-ar="أنا مهندس منتجات متكامل ومطور برمجيات مقيم في دبي، شغوف بتحويل الأفكار الطموحة إلى منصات وتطبيقات سريعة وقابلة للتوسع. أسست وهندست 3 منصات سوقية حية (تعالج أكثر من 1.8 مليون درهم من المعاملات الشهرية وتخدم أكثر من 12,400 مستخدم) إلى جانب أكثر من 26 موقعاً مخصصاً لعملاء في الإمارات.">
+                  I am a Dubai-based Full-Stack Product Engineer with a passion for turning ambitious business visions into fast, scalable, production-grade applications. Over the past few years, I've independently founded and architected 3 live multi-sided marketplaces (processing over 1.8M AED in monthly transaction volume and serving 12,400+ users) alongside 26+ custom client web solutions.
+                </p>
+                <p class="about-para" data-en="My sweet spot is high velocity without quality compromise: by integrating modern AI synthesis pipelines with battle-tested architectures, I deliver completed products in 7–10 days." data-ar="نقطة قوتي تكمن في السرعة الفائقة دون أدنى تنازل عن الجودة: بدمج تقنيات الذكاء الاصطناعي مع أفضل معايير البنية الهندسية، أسلّم المنتجات الجاهزة خلال 7-10 أيام.">
+                  My sweet spot is high velocity without quality compromise: by integrating modern AI synthesis pipelines with battle-tested architectures, I deliver completed products in 7–10 days.
+                </p>
+
+                <div class="about-status-box">
+                  <span class="status-dot"></span>
+                  <span data-en="Available for new client projects, contract roles, and technical co-founder discussions in Dubai & GCC." data-ar="متاح للمشاريع الجديدة والتعاقدات التقنية في دبي ومنطقة الخليج.">Available for new client projects, contract roles, and technical co-founder discussions in Dubai & GCC.</span>
+                </div>
+              </div>
+
+              <div class="about-skills-col">
+                <h4 class="about-section-heading" data-en="Technical Stack & Expertise" data-ar="المجموعة التقنية والخبرات">Technical Stack & Expertise</h4>
+                
+                <div class="skill-category">
+                  <span class="skill-category-label">Frontend</span>
+                  <div class="skill-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Next.js 14/15</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">Framer Motion</span>
+                    <span class="tag">RTL Arabic UX</span>
+                  </div>
+                </div>
+
+                <div class="skill-category">
+                  <span class="skill-category-label">Backend & Data</span>
+                  <div class="skill-tags">
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Supabase</span>
+                    <span class="tag">Redis</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">REST & GraphQL</span>
+                  </div>
+                </div>
+
+                <div class="skill-category">
+                  <span class="skill-category-label">Payments & Integrations</span>
+                  <div class="skill-tags">
+                    <span class="tag">Stripe</span>
+                    <span class="tag">Telr</span>
+                    <span class="tag">WhatsApp Business API</span>
+                    <span class="tag">Google Maps</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">AWS S3</span>
+                    <span class="tag">Vercel Edge</span>
+                  </div>
+                </div>
+
+                <div class="about-action-row">
+                  <a href="https://wa.me/971543214323" target="_blank" rel="noopener noreferrer" class="btn-card-primary">
+                    <span data-en="Message on WhatsApp" data-ar="مراسلة عبر واتساب">Message on WhatsApp</span>
+                  </a>
+                  <button class="btn-card-outline btn-inquire-project" data-project="Consultation / Hire" data-en="Hire Bahaa" data-ar="وظف بهاء">Hire Bahaa</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Contact & Hire Me Modal -->
+      <div class="app-modal" id="modalContact" aria-hidden="true" role="dialog" aria-labelledby="modalContactTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container modal-container-sm">
+          <div class="modal-header">
+            <div class="modal-header-info">
+              <span class="modal-eyebrow" data-en="Start Your Project &middot; Dubai, UAE" data-ar="ابدأ مشروعك &middot; دبي، الإمارات">Start Your Project &middot; Dubai, UAE</span>
+              <h3 class="modal-title" id="modalContactTitle" data-en="Get in Touch &middot; Hire Bahaa" data-ar="تواصل معي &middot; وظف بهاء">Get in Touch &middot; Hire Bahaa</h3>
+            </div>
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            <!-- Fast Contact Cards -->
+            <div class="contact-channels-grid">
+              <a href="https://wa.me/971543214323?text=Hi%20Bahaa,%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer" class="channel-card channel-wa">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8 2.53 1.08 2.53.72 2.99.68.46-.05 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.3z"/>
+                  </svg>
+                </div>
+                <div class="channel-info">
+                  <span class="channel-label" data-en="Instant WhatsApp" data-ar="واتساب فوري">Instant WhatsApp</span>
+                  <strong class="channel-val">+971 54 321 4323</strong>
+                  <span class="channel-sub" data-en="Response within 15 mins" data-ar="الرد خلال 15 دقيقة">Response within 15 mins</span>
+                </div>
+              </a>
+
+              <a href="mailto:Bahaam.coding@gmail.com" class="channel-card channel-mail">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div class="channel-info">
+                  <span class="channel-label" data-en="Email Bahaa" data-ar="البريد الإلكتروني">Email Bahaa</span>
+                  <strong class="channel-val">Bahaam.coding@gmail.com</strong>
+                  <span class="channel-sub" data-en="Detailed RFP & Proposals" data-ar="للمقترحات والملفات التفصيلية">Detailed RFP & Proposals</span>
+                </div>
+              </a>
+
+              <a href="tel:+971543214323" class="channel-card channel-phone">
+                <div class="channel-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="channel-info">
+                  <span class="channel-label" data-en="Direct Call" data-ar="اتصال مباشر">Direct Call</span>
+                  <strong class="channel-val">+971 54 321 4323</strong>
+                  <span class="channel-sub" data-en="Dubai Time (GMT+4)" data-ar="بتوقيت دبي">Dubai Time (GMT+4)</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Interactive Quick Inquiry Form -->
+            <form class="contact-form" id="contactInquiryForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formName" data-en="Your Name" data-ar="الاسم الكريم">Your Name</label>
+                  <input type="text" id="formName" name="name" required placeholder="e.g. Tariq Al Mansoori">
+                </div>
+                <div class="form-group">
+                  <label for="formContact" data-en="WhatsApp or Email" data-ar="واتساب أو البريد الإلكتروني">WhatsApp or Email</label>
+                  <input type="text" id="formContact" name="contact" required placeholder="+971 50 ... or name@company.ae">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formService" data-en="Project Type" data-ar="نوع المشروع">Project Type</label>
+                  <select id="formService" name="service">
+                    <option value="marketplace" data-en="Marketplace / Platform (CarzUAE / Escrow style)" data-ar="منصة تجارية أو سوق إلكتروني">Marketplace / Platform (CarzUAE / Escrow style)</option>
+                    <option value="client-website" data-en="Bespoke Business Website (7–10 Days)" data-ar="موقع أعمال مخصص (خلال 7-10 أيام)" selected>Bespoke Business Website (7–10 Days)</option>
+                    <option value="ai-integration" data-en="AI Integration & Automation" data-ar="دمج وأتمتة الذكاء الاصطناعي">AI Integration & Automation</option>
+                    <option value="contract" data-en="Full-Time / Contract Engineering" data-ar="تعاقد هندسي أو وظيفة كاملة">Full-Time / Contract Engineering</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="formBudget" data-en="Estimated Budget" data-ar="الميزانية المقدرة">Estimated Budget</label>
+                  <select id="formBudget" name="budget">
+                    <option value="5k-10k">AED 5,000 &ndash; 10,000</option>
+                    <option value="10k-25k" selected>AED 10,000 &ndash; 25,000</option>
+                    <option value="25k+">AED 25,000+</option>
+                    <option value="consult">Technical Consultation</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="formMessage" data-en="Project Brief or Requirements" data-ar="نبذة عن المشروع أو المتطلبات">Project Brief or Requirements</label>
+                <textarea id="formMessage" name="message" rows="3" placeholder="Tell me briefly about what you want to build and your target timeline..."></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn-cta-primary btn-submit-form" id="btnSubmitForm">
+                  <span id="submitBtnText" data-en="Send Inquiry Directly" data-ar="إرسال الطلب فوراً">Send Inquiry Directly</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+                <button type="button" class="btn-cta-ghost" id="btnSendViaWhatsApp">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8 2.53 1.08 2.53.72 2.99.68.46-.05 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.3z"/></svg>
+                  <span data-en="Send via WhatsApp" data-ar="إرسال عبر واتساب">Send via WhatsApp</span>
+                </button>
+              </div>
+
+              <!-- Success Alert Banner (hidden by default) -->
+              <div class="form-feedback-banner" id="formFeedbackBanner" style="display: none;">
+                <span class="feedback-icon">✓</span>
+                <div class="feedback-text">
+                  <strong data-en="Inquiry Sent Successfully!" data-ar="تم استلام طلبك بنجاح!">Inquiry Sent Successfully!</strong>
+                  <p data-en="Thank you! Bahaa will respond directly via WhatsApp or Email within 2 hours." data-ar="شكراً لك! سيتواصل معك بهاء عبر واتساب أو البريد الإلكتروني خلال ساعتين.">Thank you! Bahaa will respond directly via WhatsApp or Email within 2 hours.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
