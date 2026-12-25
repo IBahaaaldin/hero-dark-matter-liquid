@@ -34,6 +34,30 @@
 
 ---
 
+## 🚀 Quick Start
+
+There is nothing to build or install. Clone it and open `index.html` in a browser:
+
+```bash
+git clone https://github.com/IBahaaaldin/hero-dark-matter-liquid.git
+cd hero-dark-matter-liquid
+open index.html   # macOS. On Windows use: start index.html
+```
+
+---
+
+## 📁 Project Structure
+
+```text
+index.html    Page markup
+style.css     Styles
+script.js     Interactions
+assets/       Images and video
+preview.png   The picture above
+```
+
+---
+
 ## 👤 Author
 
 **Bahaa Mohammed**  
